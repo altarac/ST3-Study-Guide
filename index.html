@@ -2572,155 +2572,153 @@
     //
     // Format:
     //   sectionIdx: [
-    //     { title: "Display Title", file: "Filename.html" },
+    //     { title: "Display Title", url: "https://scitech.swlsb.ca/..." },
     //     ...
     //   ]
-    // Note: Filename must match the name of the HTML file in the sims repository.
-    // All links automatically point to: https://altarac.github.io/sims/[Filename]
-    // SIMULATION MAPPINGS (from altarac/sims)
+    // SIMULATION MAPPINGS: canonical links from the SWL SciTech directory
     const SIMULATION_MAPPING = {
       1: [ // Material World: Intro (foundational chemistry builder)
-        { title: "Bohr-Rutherford Builder", file: "Bohr-Rutherford Builder.html" }
+        { title: "Bohr-Rutherford Builder", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/bohr-rutherford-builder" }
       ],
       2: [ // Melting Point
-        { title: "States of Matter", file: "States of Matter.html" }
+        { title: "States of Matter", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/states-of-matter" }
       ],
       3: [ // Boiling Point
-        { title: "States of Matter", file: "States of Matter.html" }
+        { title: "States of Matter", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/states-of-matter" }
       ],
       4: [ // Density
-        { title: "Density Lab", file: "Density Lab.html" },
-        { title: "Water Displacement", file: "Water Displacement.html" },
-        { title: "Mass with a Digital Scale", file: "Mass with a Digital Scale.html" }
+        { title: "Density Lab", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/density-lab" },
+        { title: "Water Displacement", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/water-displacement" },
+        { title: "Mass with a Digital Scale", url: "https://scitech.swlsb.ca/simulations-models/more/elem/digital-scale-mass" }
       ],
       5: [ // Solubility
-        { title: "Solubility", file: "Solubility.html" }
+        { title: "Solubility", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/solubility" }
       ],
       6: [ // Reaction to Indicators
-        { title: "Acid-Base Identification Labs", file: "Acid-Base Identification Labs.html" },
-        { title: "Chemical Reaction Indicators", file: "Chemical Reaction Indicators.html" }
+        { title: "Acid-Base Identification Labs", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/acid-base-identification-lab" },
+        { title: "Chemical Reaction Indicators", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/chemical-change-indicators" }
       ],
       7: [ // Solutions
-        { title: "Solubility", file: "Solubility.html" }
+        { title: "Solubility", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/solubility" }
       ],
       8: [ // Concentration
-        { title: "Concentrations", file: "Concentrations.html" },
-        { title: "Units Conversion", file: "Units Conversion.html" }
+        { title: "Concentrations", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/concentrations" },
+        { title: "Units Conversion Practice (Rapid Fire Units)", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/rapid-fire-units" }
       ],
       9: [ // Particle Model
-        { title: "Osmosis vs Diffusion", file: "Osmosis vs Diffusion.html" },
-        { title: "States of Matter", file: "States of Matter.html" },
-        { title: "Dalton's Model", file: "Dalton's Model.html" }
+        { title: "Osmosis vs Diffusion", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/osmosis-vs-diffusion" },
+        { title: "States of Matter", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/states-of-matter" },
+        { title: "Dalton's Model", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/daltons-model" }
       ],
       10: [ // Dilution
-        { title: "Dilution", file: "Dilution.html" },
-        { title: "Units Conversion", file: "Units Conversion.html" }
+        { title: "Dilution", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/dilutions" },
+        { title: "Units Conversion Practice (Rapid Fire Units)", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/rapid-fire-units" }
       ],
       11: [ // Phase Changes
-        { title: "States of Matter", file: "States of Matter.html" }
+        { title: "States of Matter", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/states-of-matter" }
       ],
       12: [ // Chemical Changes
-        { title: "Burning Iron Wool", file: "Burning Iron Wool.html" },
-        { title: "Conservation of Mass", file: "Conservation of Mass.html" }
+        { title: "Burning Iron Wool", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/burning-iron-wool" },
+        { title: "Conservation of Mass", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/conservation-of-mass" }
       ],
       13: [ // Decomposition and Synthesis
-        { title: "Dalton's Model", file: "Dalton's Model.html" },
-        { title: "Photosynthesis", file: "Photosynthesis.html" }
+        { title: "Dalton's Model", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/daltons-model" },
+        { title: "Photosynthesis", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/photosynthesis" }
       ],
       14: [ // Oxidation
-        { title: "Burning Iron Wool", file: "Burning Iron Wool.html" }
+        { title: "Burning Iron Wool", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/burning-iron-wool" }
       ],
       15: [ // Precipitation
-        { title: "Chemical Reaction Indicators", file: "Chemical Reaction Indicators.html" }
+        { title: "Chemical Reaction Indicators", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/chemical-change-indicators" }
       ],
       16: [ // Transformation of Energy
 
       ],
       17: [ // Pure Substance
-        { title: "Separation Techniques Lab", file: "Separation Techniques Lab.html" }
+        { title: "Separation Techniques Lab", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/separation-techniques-lab" }
       ],
       18: [ // Homogeneous & Heterogeneous Mixtures
-        { title: "Separation Techniques Lab", file: "Separation Techniques Lab.html" }
+        { title: "Separation Techniques Lab", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/separation-techniques-lab" }
       ],
       19: [ // Fluids
-        { title: "Fluids", file: "Fluids.html" },
-        { title: "Pressure", file: "Pressure.html" },
-        { title: "Pressure Equalizer", file: "Pressure Equalizer.html" }
+        { title: "Fluids", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/fluids" },
+        { title: "Pressure", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/pressure" },
+        { title: "Pressure Equalizer", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/pressure-equalizer" }
       ],
       20: [ // Waves
-        { title: "Waves", file: "Waves.html" },
-        { title: "EM Spectrum", file: "EM Spectrum.html" }
+        { title: "Waves", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/waves" },
+        { title: "EM Spectrum", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/em-spectrum" }
       ],
       21: [ // Deviation of Light Waves
-        { title: "Reflection", file: "Reflection.html" },
-        { title: "Lenses", file: "Lenses.html" }
+        { title: "Reflection", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/reflection" },
+        { title: "Lenses", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/lenses" }
       ],
       22: [ // Living World: Intro (foundational biology classification key)
-        { title: "Dichotomous Key", file: "Dichotomous Key.html" }
+        { title: "Dichotomous Key", url: "https://scitech.swlsb.ca/simulations-models/more/elem/dichotomous-key" }
       ],
       24: [ // Digestive System
-        { title: "Macronutrient Lab", file: "Macronutrient Lab.html" },
-        { title: "Nutrition Labels", file: "Nutrition Labels.html" }
+        { title: "Macronutrient Lab", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/macronutrient-lab" },
+        { title: "Nutrition Labels", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/nutrition-labels" }
       ],
       25: [ // Respiratory System
-        { title: "Diffusion in the Lungs", file: "Diffusion in the Lungs.html" }
+        { title: "Diffusion in the Lungs", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/diffusion-in-the-lungs" }
       ],
       26: [ // Circulatory System
-        { title: "Blood Typing Lab", file: "Blood Typing Lab.html" },
-        { title: "Blood Compatibility", file: "Blood Compatibility.html" }
+        { title: "Blood Typing Lab", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/blood-typing-lab" },
+        { title: "Blood Compatibility", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/blood-compatibility" }
       ],
       29: [ // Nervous System
-        { title: "Nervous System", file: "Nervous System.html" }
+        { title: "Nervous System", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/nervous-system" }
       ],
       36: [ // Cell Division: DNA
-        { title: "Cell Division", file: "Cell Division.html" }
+        { title: "Cell Division", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/cell-division" }
       ],
       37: [ // Cell Division: Mitosis and Meiosis
-        { title: "Cell Division", file: "Cell Division.html" }
+        { title: "Cell Division", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/cell-division" }
       ],
       38: [ // Genetic Diversity
-        { title: "Evolution", file: "Evolution.html" }
+        { title: "Evolution", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/evolution" }
       ],
       42: [ // Earth and Space: Intro (foundational geology/earth models)
-        { title: "Orogenesis", file: "Orogenesis.html" },
-        { title: "Watersheds", file: "Watersheds.html" },
-        { title: "Convection Currents", file: "Convection Currents.html" }
+        { title: "Orogenesis", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/orogenesis" },
+        { title: "Watersheds", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/watersheds" },
+        { title: "Convection Currents", url: "https://scitech.swlsb.ca/simulations-models/more/elem/convection-currents" }
       ],
       43: [ // Lithosphere: Stratigraphic Layers
-        { title: "Stratigraphy", file: "Stratigraphy.html" }
+        { title: "Stratigraphy", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/stratigraphy" }
       ],
       47: [ // Astronomical Phenomena
-        { title: "Seasons", file: "Seasons.html" },
-        { title: "Phases of the Moon", file: "Phases of the Moon.html" }
+        { title: "Seasons", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/seasons" },
+        { title: "Phases of the Moon", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/phases-of-the-moon" }
       ],
       49: [ // Graphical Language: Standards and Representation
-        { title: "Technical Drawings", file: "Technical Drawings.html" },
-        { title: "Isometric projections", file: "Isometric projections.html" }
+        { title: "Technical Drawings", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/technical-drawings" },
+        { title: "Isometric projections", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/isometric-projections" }
       ],
       51: [ // Graphical Language: Forms of Representation
-        { title: "Technical Drawings", file: "Technical Drawings.html" },
-        { title: "Isometric projections", file: "Isometric projections.html" }
+        { title: "Technical Drawings", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/technical-drawings" },
+        { title: "Isometric projections", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/isometric-projections" }
       ],
       52: [ // Graphical Language: Orthogonal projections
-        { title: "Technical Drawings", file: "Technical Drawings.html" },
-        { title: "Isometric projections", file: "Isometric projections.html" }
+        { title: "Technical Drawings", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/technical-drawings" },
+        { title: "Isometric projections", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/isometric-projections" }
       ],
       57: [ // Mechanical Engineering: Motion Transmission and Transformation
-        { title: "Rack and Pinion", file: "Rack and Pinion.html" },
-        { title: "Worm and Gear", file: "Worm and Gear.html" },
-        { title: "Lever Classes", file: "Lever Classes.html" }
+        { title: "Rack and Pinion", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/rack-and-pinion" },
+        { title: "Worm and Gear", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/worm-and-gear" },
+        { title: "Lever Classes", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/lever-classes" }
       ],
       58: [ // Mechanical Engineering: Motion Transmission Systems
-        { title: "Worm and Gear", file: "Worm and Gear.html" }
+        { title: "Worm and Gear", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/worm-and-gear" }
       ],
       59: [ // Mechanical Engineering: Motion Transformation Systems
-        { title: "Rack and Pinion", file: "Rack and Pinion.html" }
+        { title: "Rack and Pinion", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/rack-and-pinion" }
       ],
       60: [ // Materials
 
       ],
       61: [ // Biotechnology
-        { title: "Cell Division", file: "Cell Division.html" }
+        { title: "Cell Division", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/cell-division" }
       ]
     };
 
@@ -3138,7 +3136,7 @@
         matchingSims.forEach(sim => {
           const simLink = document.createElement('a');
           simLink.className = 'sim-card-link';
-          simLink.href = `https://altarac.github.io/sims/${encodeURIComponent(sim.file)}`;
+          simLink.href = sim.url;
           simLink.target = '_blank';
           simLink.innerHTML = `
             <div class="sim-card-link-icon">
