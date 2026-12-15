@@ -2567,158 +2567,91 @@
     // =========================================================================
     // DYNAMIC INTERACTIVE SIMULATIONS DATABASE
     // =========================================================================
-    // To add or remove simulation links for any study guide section, edit the
-    // SIMULATION_MAPPING object below.
-    //
-    // Format:
-    //   sectionIdx: [
-    //     { title: "Display Title", url: "https://scitech.swlsb.ca/..." },
-    //     ...
-    //   ]
-    // SIMULATION MAPPINGS: canonical links from the SWL SciTech directory
+    // Secondary III review only. Match each simulation to the specific section goal.
+    // Section IDs remain stable so stored progress and quiz answers still match.
     const SIMULATION_MAPPING = {
-      1: [ // Material World: Intro (foundational chemistry builder)
-        { title: "Bohr-Rutherford Builder", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/bohr-rutherford-builder" }
-      ],
       2: [ // Melting Point
-        { title: "States of Matter", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/states-of-matter" }
+        { title: "States of Matter", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-1/states-of-matter" }
       ],
       3: [ // Boiling Point
-        { title: "States of Matter", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/states-of-matter" }
+        { title: "States of Matter", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-1/states-of-matter" }
       ],
       4: [ // Density
-        { title: "Density Lab", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/density-lab" },
-        { title: "Water Displacement", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/water-displacement" },
-        { title: "Mass with a Digital Scale", url: "https://scitech.swlsb.ca/simulations-models/more/elem/digital-scale-mass" }
+        { title: "Density Lab", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/density-lab" },
+        { title: "Water Displacement", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-1/water-displacement" },
+        { title: "Mass with a Digital Scale", url: "https://scitech.swlsb.ca/scitech-sims/more/elem/digital-scale-mass" }
       ],
       5: [ // Solubility
-        { title: "Solubility", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/solubility" }
+        { title: "Solubility", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/solubility" }
       ],
       6: [ // Reaction to Indicators
-        { title: "Acid-Base Identification Labs", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/acid-base-identification-lab" },
-        { title: "Chemical Reaction Indicators", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/chemical-change-indicators" }
+        { title: "Acid-Base Identification Labs", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-1/acid-base-identification-lab" },
+        { title: "Chemical Reaction Indicators", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-1/chemical-change-indicators" }
       ],
       7: [ // Solutions
-        { title: "Solubility", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/solubility" }
-      ],
-      8: [ // Concentration
-        { title: "Concentrations", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/concentrations" },
-        { title: "Units Conversion Practice (Rapid Fire Units)", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/rapid-fire-units" }
-      ],
-      9: [ // Particle Model
-        { title: "Osmosis vs Diffusion", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/osmosis-vs-diffusion" },
-        { title: "States of Matter", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/states-of-matter" },
-        { title: "Dalton's Model", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/daltons-model" }
+        { title: "Solubility", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/solubility" }
       ],
       10: [ // Dilution
-        { title: "Dilution", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/dilutions" },
-        { title: "Units Conversion Practice (Rapid Fire Units)", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/rapid-fire-units" }
+        { title: "Dilution", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/dilutions" }
       ],
       11: [ // Phase Changes
-        { title: "States of Matter", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/states-of-matter" }
-      ],
-      12: [ // Chemical Changes
-        { title: "Burning Iron Wool", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/burning-iron-wool" },
-        { title: "Conservation of Mass", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/conservation-of-mass" }
+        { title: "States of Matter", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-1/states-of-matter" }
       ],
       13: [ // Decomposition and Synthesis
-        { title: "Dalton's Model", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/daltons-model" },
-        { title: "Photosynthesis", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/photosynthesis" }
+        { title: "Dalton's Model", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-1/daltons-model" }
       ],
       14: [ // Oxidation
-        { title: "Burning Iron Wool", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/burning-iron-wool" }
+        { title: "Chemical Reaction Indicators", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-1/chemical-change-indicators" }
       ],
       15: [ // Precipitation
-        { title: "Chemical Reaction Indicators", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/chemical-change-indicators" }
-      ],
-      16: [ // Transformation of Energy
-
-      ],
-      17: [ // Pure Substance
-        { title: "Separation Techniques Lab", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/separation-techniques-lab" }
-      ],
-      18: [ // Homogeneous & Heterogeneous Mixtures
-        { title: "Separation Techniques Lab", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/separation-techniques-lab" }
+        { title: "Chemical Reaction Indicators", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-1/chemical-change-indicators" }
       ],
       19: [ // Fluids
-        { title: "Fluids", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/fluids" },
-        { title: "Pressure", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/pressure" },
-        { title: "Pressure Equalizer", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/pressure-equalizer" }
+        { title: "Fluids", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/fluids" },
+        { title: "Pressure", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/pressure" }
       ],
       20: [ // Waves
-        { title: "Waves", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/waves" },
-        { title: "EM Spectrum", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/em-spectrum" }
+        { title: "Waves", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/waves" },
+        { title: "EM Spectrum", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/em-spectrum" }
       ],
       21: [ // Deviation of Light Waves
-        { title: "Reflection", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/reflection" },
-        { title: "Lenses", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/lenses" }
-      ],
-      22: [ // Living World: Intro (foundational biology classification key)
-        { title: "Dichotomous Key", url: "https://scitech.swlsb.ca/simulations-models/more/elem/dichotomous-key" }
+        { title: "Reflection", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/reflection" }
       ],
       24: [ // Digestive System
-        { title: "Macronutrient Lab", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/macronutrient-lab" },
-        { title: "Nutrition Labels", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/nutrition-labels" }
+        { title: "Macronutrient Lab", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/macronutrient-lab" },
+        { title: "Nutrition Labels", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/nutrition-labels" }
       ],
       25: [ // Respiratory System
-        { title: "Diffusion in the Lungs", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/diffusion-in-the-lungs" }
+        { title: "Diffusion in the Lungs", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/diffusion-in-the-lungs" }
       ],
       26: [ // Circulatory System
-        { title: "Blood Typing Lab", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/blood-typing-lab" },
-        { title: "Blood Compatibility", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/blood-compatibility" }
+        { title: "Blood Typing Lab", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/blood-typing-lab" },
+        { title: "Blood Compatibility", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/blood-compatibility" }
       ],
       29: [ // Nervous System
-        { title: "Nervous System", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/nervous-system" }
-      ],
-      36: [ // Cell Division: DNA
-        { title: "Cell Division", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/cell-division" }
+        { title: "Nervous System", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/nervous-system" }
       ],
       37: [ // Cell Division: Mitosis and Meiosis
-        { title: "Cell Division", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/cell-division" }
-      ],
-      38: [ // Genetic Diversity
-        { title: "Evolution", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/evolution" }
-      ],
-      42: [ // Earth and Space: Intro (foundational geology/earth models)
-        { title: "Orogenesis", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/orogenesis" },
-        { title: "Watersheds", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/watersheds" },
-        { title: "Convection Currents", url: "https://scitech.swlsb.ca/simulations-models/more/elem/convection-currents" }
+        { title: "Cell Division", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-1/cell-division" }
       ],
       43: [ // Lithosphere: Stratigraphic Layers
-        { title: "Stratigraphy", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/stratigraphy" }
-      ],
-      47: [ // Astronomical Phenomena
-        { title: "Seasons", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/seasons" },
-        { title: "Phases of the Moon", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/phases-of-the-moon" }
-      ],
-      49: [ // Graphical Language: Standards and Representation
-        { title: "Technical Drawings", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/technical-drawings" },
-        { title: "Isometric projections", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/isometric-projections" }
+        { title: "Stratigraphy", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/stratigraphy" }
       ],
       51: [ // Graphical Language: Forms of Representation
-        { title: "Technical Drawings", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/technical-drawings" },
-        { title: "Isometric projections", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/isometric-projections" }
+        { title: "Isometric projections", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/isometric-projections" }
       ],
       52: [ // Graphical Language: Orthogonal projections
-        { title: "Technical Drawings", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/technical-drawings" },
-        { title: "Isometric projections", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/isometric-projections" }
+        { title: "Isometric projections", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/isometric-projections" }
       ],
       57: [ // Mechanical Engineering: Motion Transmission and Transformation
-        { title: "Rack and Pinion", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/rack-and-pinion" },
-        { title: "Worm and Gear", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/worm-and-gear" },
-        { title: "Lever Classes", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/lever-classes" }
+        { title: "Rack and Pinion", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/rack-and-pinion" },
+        { title: "Worm and Gear", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/worm-and-gear" }
       ],
       58: [ // Mechanical Engineering: Motion Transmission Systems
-        { title: "Worm and Gear", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/worm-and-gear" }
+        { title: "Worm and Gear", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/worm-and-gear" }
       ],
       59: [ // Mechanical Engineering: Motion Transformation Systems
-        { title: "Rack and Pinion", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-2/rack-and-pinion" }
-      ],
-      60: [ // Materials
-
-      ],
-      61: [ // Biotechnology
-        { title: "Cell Division", url: "https://scitech.swlsb.ca/simulations-models/more/hs-cycle-1/cell-division" }
+        { title: "Rack and Pinion", url: "https://scitech.swlsb.ca/scitech-sims/more/hs-cycle-2/rack-and-pinion" }
       ]
     };
 
@@ -2815,11 +2748,18 @@
 
 
 
+    // Source divider pages are not study sections; keep their indices intact.
+    const STUDY_SECTIONS = STUDY_GUIDE_DATA.map((sec, idx) => ({
+      ...sec, idx, unit: sec.name.split(': ')[0]
+    })).filter(sec => sec.name.includes(': ') && !sec.name.endsWith(': Intro'));
+    const STUDY_SECTION_IDS = new Set(STUDY_SECTIONS.map(sec => sec.idx));
+    const FIRST_STUDY_SECTION = STUDY_SECTIONS[0].idx;
+
     // APP STATE
     let currentState = {
       currentMode: 'dashboard',
-      activeSectionIdx: 2, // Default to Melting Point
-      readProgress: JSON.parse(localStorage.getItem('readProgress') || '[]'),
+      activeSectionIdx: FIRST_STUDY_SECTION,
+      readProgress: [...new Set(JSON.parse(localStorage.getItem('readProgress') || '[]'))].filter(idx => STUDY_SECTION_IDS.has(idx)),
       quizScore: JSON.parse(localStorage.getItem('quizScore') || '{}'), // sectionIdx: {correct, total}
       simsExplored: JSON.parse(localStorage.getItem('simsExplored') || '[]'),
       activeSimulator: null
@@ -2893,8 +2833,8 @@
       ];
 
       // Group sections into units
-      STUDY_GUIDE_DATA.forEach((sec, idx) => {
-        if (sec.name.includes("Intro") || sec.name.includes("Cover")) return;
+      STUDY_SECTIONS.forEach(sec => {
+        const idx = sec.idx;
 
         let unitMatch = null;
         if (sec.name.startsWith("Material World")) unitMatch = units[0];
@@ -2998,6 +2938,7 @@
 
     // LOAD SECTION CONTENT
     function loadSection(idx) {
+      if (!STUDY_SECTION_IDS.has(idx)) idx = FIRST_STUDY_SECTION;
       currentState.activeSectionIdx = idx;
       switchMode('study');
 
@@ -3458,7 +3399,7 @@
 
     // STUDY PROGRESS PROGRESS RING
     function updateProgressRing() {
-      const totalSections = STUDY_GUIDE_DATA.length - 2; // exclude intro/cover
+      const totalSections = STUDY_SECTIONS.length;
       const readCount = currentState.readProgress.length;
       const percent = totalSections > 0 ? Math.round((readCount / totalSections) * 100) : 0;
 
@@ -3713,23 +3654,11 @@
       if (!query || query.trim().length < 2) return;
       query = query.toLowerCase().trim();
 
-      // We will perform a smart search across all sections, explanations, and questions.
-      // If we find matches, switch to a temporary search results pane or display them.
-      // For this study guide, we can switch to the study mode and load the first matching section,
-      // or we can highlight matches.
-      // Let's search sections
-      let matchedIdx = -1;
-      for (let i = 0; i < STUDY_GUIDE_DATA.length; i++) {
-        const sec = STUDY_GUIDE_DATA[i];
-        if (sec.name.toLowerCase().includes(query) || sec.explanation.toLowerCase().includes(query)) {
-          matchedIdx = i;
-          break;
-        }
-      }
-
-      if (matchedIdx !== -1) {
-        loadSection(matchedIdx);
-      }
+      const match = STUDY_SECTIONS.find(sec => sec.name.toLowerCase().includes(query))
+        || STUDY_SECTIONS.find(sec => sec.explanation.toLowerCase().includes(query)
+          || sec.outcomes.some(goal => goal.toLowerCase().includes(query))
+          || sec.questions.some(item => item.question.toLowerCase().includes(query)));
+      if (match) loadSection(match.idx);
     }
 
     // FLASHCARDS ENGINE
@@ -3849,7 +3778,7 @@
     // UPDATE DASHBOARD PROGRESS
     function updateDashboardStats() {
       // Study Progress Read
-      const totalSections = STUDY_GUIDE_DATA.length - 2;
+      const totalSections = STUDY_SECTIONS.length;
       const readCount = currentState.readProgress.length;
       const readPercent = totalSections > 0 ? Math.round((readCount / totalSections) * 100) : 0;
       document.getElementById('dash-read-percent').innerText = `${readPercent}%`;
@@ -3878,12 +3807,13 @@
 
       // Calculate unit progress (sections studied per unit)
       const counts = {
-        'Material World': { studied: 0, total: 21 },
-        'Living World': { studied: 0, total: 20 },
-        'Earth and Space': { studied: 0, total: 6 },
-        'Technological World': { studied: 0, total: 14 }
+        'Material World': { studied: 0, total: 0 },
+        'Living World': { studied: 0, total: 0 },
+        'Earth and Space': { studied: 0, total: 0 },
+        'Technological World': { studied: 0, total: 0 }
       };
 
+      for (const { unit } of STUDY_SECTIONS) counts[unit].total++;
       currentState.readProgress.forEach(idx => {
         const name = STUDY_GUIDE_DATA[idx].name;
         if (name.startsWith('Material World')) counts['Material World'].studied++;
@@ -3907,20 +3837,12 @@
     }
 
     function startUnit(unitName) {
-      // Find first section in this unit
-      let targetIdx = 2;
-      for (let i = 0; i < STUDY_GUIDE_DATA.length; i++) {
-        if (STUDY_GUIDE_DATA[i].name.startsWith(unitName)) {
-          targetIdx = i;
-          break;
-        }
-      }
-      loadSection(targetIdx);
+      const first = STUDY_SECTIONS.find(sec => sec.unit === unitName);
+      if (first) loadSection(first.idx);
     }
 
     function continueStudying() {
-      // Load last studied section or section index 2
-      const lastSec = currentState.readProgress.length > 0 ? currentState.readProgress[currentState.readProgress.length - 1] : 2;
+      const lastSec = currentState.readProgress.at(-1) ?? FIRST_STUDY_SECTION;
       loadSection(lastSec);
     }
 
