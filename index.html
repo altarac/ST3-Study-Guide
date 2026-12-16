@@ -530,11 +530,14 @@
     .dashboard-header-card {
       background: linear-gradient(135deg, var(--color-primary), #8b5cf6);
       color: #ffffff;
-      padding: 40px;
+      flex: 0 0 auto;
+      min-height: 166px;
+      padding: clamp(24px, 3vw, 40px);
       border-radius: var(--radius-xl);
       box-shadow: var(--shadow-lg);
-      display: flex;
-      justify-content: space-between;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: clamp(20px, 3vw, 40px);
       align-items: center;
       position: relative;
       overflow: hidden;
@@ -550,21 +553,42 @@
     }
 
     .dashboard-header-text {
-      max-width: 60%;
+      min-width: 0;
+      max-width: 66ch;
       position: relative;
       z-index: 2;
     }
 
-    .dashboard-header-text h2 {
-      font-size: 28px;
-      font-weight: 800;
+    .dashboard-header-kicker {
+      display: block;
       margin-bottom: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+
+    .dashboard-header-text h2 {
+      font-size: clamp(25px, 3vw, 38px);
+      font-weight: 800;
+      line-height: 1.13;
+      margin: 0 0 10px;
     }
 
     .dashboard-header-text p {
-      font-size: 14px;
-      opacity: 0.9;
-      line-height: 1.5;
+      font-size: 15px;
+      opacity: 0.95;
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    .dashboard-header-card .continue-study-btn {
+      min-height: 44px;
+      justify-self: start;
+    }
+
+    @media (max-width: 780px) {
+      .dashboard-header-card { grid-template-columns: minmax(0, 1fr); gap: 20px; }
     }
 
     .continue-study-btn {
@@ -2357,10 +2381,9 @@
         <div class="dashboard-header-card">
           <div class="dashboard-header-bg"><i class="fa-solid fa-graduation-cap"></i></div>
           <div class="dashboard-header-text">
-            <h2>Welcome to your Science & Technology Study Hub!</h2>
-            <p>Master characteristic properties, biological systems, geological time, and mechanical engineering for
-              Secondary 3. Track your progress, review key vocabulary flashcards, and practice unit quizzes to ace your
-              course exams.</p>
+            <span class="dashboard-header-kicker">Science &amp; Technology</span>
+            <h2>Secondary 3 Study Guide</h2>
+            <p>Review concepts, practise with quizzes and flashcards, or pick up where you left off.</p>
           </div>
           <button class="continue-study-btn" onclick="continueStudying()">
             <i class="fa-solid fa-play"></i> Continue Study
