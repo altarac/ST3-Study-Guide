@@ -2259,6 +2259,9 @@
 .st3-video-card{margin-top:20px}
 .st3-video-card h3{margin-bottom:10px}
 .st3-video-link{margin-top:8px;font-weight:650}
+.st3-video-embed{margin:8px 0 4px}
+.st3-video-embed summary{cursor:pointer;font-weight:650;padding:8px 0}
+.st3-video-embed iframe{display:block;width:100%;aspect-ratio:16 / 9;border:0;border-radius:8px}
 .st3-image-error{display:block;font-size:14px;color:var(--text-muted);padding:10px}
 #image-zoom-modal{width:min(92vw,1000px);max-width:92vw;max-height:94dvh;margin:auto;padding:16px;border:1px solid #94a3b8;border-radius:15px;background:#142238;color:white;overflow:auto}
 #image-zoom-modal::backdrop{background:#111c2dd9}
@@ -2940,10 +2943,12 @@
       19:[['JJnmJkk56Hc','Compressible and Incompressible Fluids']],
       20:[['wv2HO_52_0A','Amplitude vs Frequency']],
       21:[['uhYqZ-UpprI','Drawing a Reflected Ray']],
-      24:[['8uYAKciKiH4','The Digestive System']],
+      24:[['_ia1XMHC-Mc','Digestive System Anatomy',true],['8uYAKciKiH4','The Digestive System']],
       25:[['lnCJ7YmeDZg','Mechanics of Breathing'],['w8MKDH031LM','Gas Exchange']],
       26:[['w8MKDH031LM','Gas Exchange'],['k53UbwEOH5k','Components of Blood']],
       29:[['wITsgSKVh88','The Nervous System']],
+      30:[['aw9KDybrZsM','The Eye and Vision',true]],
+      47:[['oDUwKavewbo','The Astronomical Unit',true]],
       49:[['fH6RyjGg6L8','Reading an Exploded View (assembly example)']]
     };
     function activeChapter() { return Number(document.getElementById('observatory-select')?.value || 0); }
@@ -3019,7 +3024,7 @@
     }
     function renderLessonVideos(idx) {
       const card = document.getElementById('st3-video-card');
-      const links = ST3_VIDEOS[idx] || [];
+      const links = idx === 47 && activeChapter() === 10 ? [] : (ST3_VIDEOS[idx] || []);
       card.hidden = links.length === 0;
       card.replaceChildren();
       if (!links.length) return;
@@ -3027,7 +3032,26 @@
       h.className = 'quiz-title';
       h.textContent = 'SciTech in 60 Seconds';
       card.appendChild(h);
-      for (const [id,title] of links) {
+      for (const [id,title,canEmbed] of links) {
+        if (canEmbed) {
+          const details=document.createElement('details');
+          details.className='st3-video-embed';
+          const toggle=document.createElement('summary');
+          toggle.textContent='Play '+title+' here';
+          details.append(toggle);
+          details.addEventListener('toggle',()=>{
+            if (!details.open) { details.querySelector('iframe')?.remove(); return; }
+            if (details.querySelector('iframe')) return;
+            const frame=document.createElement('iframe');
+            frame.title=title+' video';
+            frame.src='https://www.youtube-nocookie.com/embed/'+id;
+            frame.referrerPolicy='strict-origin-when-cross-origin';
+            frame.allow='encrypted-media; picture-in-picture; fullscreen';
+            frame.allowFullscreen=true;
+            details.append(frame);
+          });
+          card.append(details);
+        }
         const a=document.createElement('a');
         a.className='sim-card-link st3-video-link';
         a.href='https://www.youtube.com/watch?v='+id;
